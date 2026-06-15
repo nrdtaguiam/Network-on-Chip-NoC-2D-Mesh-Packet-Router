@@ -1,0 +1,819 @@
+$date
+	Mon Jun 15 15:44:24 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_noc_router $end
+$var wire 1 ! out_valid_west $end
+$var wire 1 " out_valid_south $end
+$var wire 1 # out_valid_north $end
+$var wire 1 $ out_valid_local $end
+$var wire 1 % out_valid_east $end
+$var wire 32 & out_data_west [31:0] $end
+$var wire 32 ' out_data_south [31:0] $end
+$var wire 32 ( out_data_north [31:0] $end
+$var wire 32 ) out_data_local [31:0] $end
+$var wire 32 * out_data_east [31:0] $end
+$var wire 1 + in_ready_west $end
+$var wire 1 , in_ready_south $end
+$var wire 1 - in_ready_north $end
+$var wire 1 . in_ready_local $end
+$var wire 1 / in_ready_east $end
+$var reg 1 0 clk $end
+$var reg 32 1 in_data_east [31:0] $end
+$var reg 32 2 in_data_local [31:0] $end
+$var reg 32 3 in_data_north [31:0] $end
+$var reg 32 4 in_data_south [31:0] $end
+$var reg 32 5 in_data_west [31:0] $end
+$var reg 1 6 in_valid_east $end
+$var reg 1 7 in_valid_local $end
+$var reg 1 8 in_valid_north $end
+$var reg 1 9 in_valid_south $end
+$var reg 1 : in_valid_west $end
+$var reg 1 ; out_ready_east $end
+$var reg 1 < out_ready_local $end
+$var reg 1 = out_ready_north $end
+$var reg 1 > out_ready_south $end
+$var reg 1 ? out_ready_west $end
+$var reg 1 @ rst_n $end
+$scope module uut $end
+$var wire 1 0 clk $end
+$var wire 32 A in_data_east [31:0] $end
+$var wire 32 B in_data_local [31:0] $end
+$var wire 32 C in_data_north [31:0] $end
+$var wire 32 D in_data_south [31:0] $end
+$var wire 32 E in_data_west [31:0] $end
+$var wire 1 6 in_valid_east $end
+$var wire 1 7 in_valid_local $end
+$var wire 1 8 in_valid_north $end
+$var wire 1 9 in_valid_south $end
+$var wire 1 : in_valid_west $end
+$var wire 1 ; out_ready_east $end
+$var wire 1 < out_ready_local $end
+$var wire 1 = out_ready_north $end
+$var wire 1 > out_ready_south $end
+$var wire 1 ? out_ready_west $end
+$var wire 1 @ rst_n $end
+$var wire 5 F req_to_out_west [4:0] $end
+$var wire 5 G req_to_out_south [4:0] $end
+$var wire 5 H req_to_out_north [4:0] $end
+$var wire 5 I req_to_out_local [4:0] $end
+$var wire 5 J req_to_out_east [4:0] $end
+$var wire 1 ! out_valid_west $end
+$var wire 1 " out_valid_south $end
+$var wire 1 # out_valid_north $end
+$var wire 1 $ out_valid_local $end
+$var wire 1 % out_valid_east $end
+$var wire 1 + in_ready_west $end
+$var wire 1 , in_ready_south $end
+$var wire 1 - in_ready_north $end
+$var wire 1 . in_ready_local $end
+$var wire 1 / in_ready_east $end
+$var wire 5 K grant_west [4:0] $end
+$var wire 5 L grant_south [4:0] $end
+$var wire 5 M grant_north [4:0] $end
+$var wire 5 N grant_local [4:0] $end
+$var wire 5 O grant_east [4:0] $end
+$var wire 5 P fifo_wr_en [4:0] $end
+$var wire 5 Q fifo_rd_en [4:0] $end
+$var wire 3 R dest_y_west [2:0] $end
+$var wire 3 S dest_y_south [2:0] $end
+$var wire 3 T dest_y_north [2:0] $end
+$var wire 3 U dest_y_local [2:0] $end
+$var wire 3 V dest_y_east [2:0] $end
+$var wire 3 W dest_x_west [2:0] $end
+$var wire 3 X dest_x_south [2:0] $end
+$var wire 3 Y dest_x_north [2:0] $end
+$var wire 3 Z dest_x_local [2:0] $end
+$var wire 3 [ dest_x_east [2:0] $end
+$var parameter 3 \ MY_X $end
+$var parameter 3 ] MY_Y $end
+$var parameter 32 ^ PORT_EAST $end
+$var parameter 32 _ PORT_LOCAL $end
+$var parameter 32 ` PORT_NORTH $end
+$var parameter 32 a PORT_SOUTH $end
+$var parameter 32 b PORT_WEST $end
+$var reg 32 c out_data_east [31:0] $end
+$var reg 32 d out_data_local [31:0] $end
+$var reg 32 e out_data_north [31:0] $end
+$var reg 32 f out_data_south [31:0] $end
+$var reg 32 g out_data_west [31:0] $end
+$var reg 5 h req_dir_east [4:0] $end
+$var reg 5 i req_dir_local [4:0] $end
+$var reg 5 j req_dir_north [4:0] $end
+$var reg 5 k req_dir_south [4:0] $end
+$var reg 5 l req_dir_west [4:0] $end
+$scope module inst_arbiter_east $end
+$var wire 1 0 clk $end
+$var wire 5 m req [4:0] $end
+$var wire 1 @ rst_n $end
+$var wire 1 n update $end
+$var reg 5 o grant [4:0] $end
+$var reg 3 p pointer [2:0] $end
+$upscope $end
+$scope module inst_arbiter_local $end
+$var wire 1 0 clk $end
+$var wire 5 q req [4:0] $end
+$var wire 1 @ rst_n $end
+$var wire 1 r update $end
+$var reg 5 s grant [4:0] $end
+$var reg 3 t pointer [2:0] $end
+$upscope $end
+$scope module inst_arbiter_north $end
+$var wire 1 0 clk $end
+$var wire 5 u req [4:0] $end
+$var wire 1 @ rst_n $end
+$var wire 1 v update $end
+$var reg 5 w grant [4:0] $end
+$var reg 3 x pointer [2:0] $end
+$upscope $end
+$scope module inst_arbiter_south $end
+$var wire 1 0 clk $end
+$var wire 5 y req [4:0] $end
+$var wire 1 @ rst_n $end
+$var wire 1 z update $end
+$var reg 5 { grant [4:0] $end
+$var reg 3 | pointer [2:0] $end
+$upscope $end
+$scope module inst_arbiter_west $end
+$var wire 1 0 clk $end
+$var wire 5 } req [4:0] $end
+$var wire 1 @ rst_n $end
+$var wire 1 ~ update $end
+$var reg 5 !" grant [4:0] $end
+$var reg 3 "" pointer [2:0] $end
+$upscope $end
+$scope module inst_fifo_east $end
+$var wire 1 0 clk $end
+$var wire 32 #" din [31:0] $end
+$var wire 32 $" dout [31:0] $end
+$var wire 1 %" rd_en $end
+$var wire 1 @ rst_n $end
+$var wire 1 &" wr_en $end
+$var wire 1 '" full $end
+$var wire 1 (" empty $end
+$var parameter 32 )" ADDR_WIDTH $end
+$var parameter 32 *" DATA_WIDTH $end
+$var parameter 32 +" DEPTH $end
+$var reg 3 ," count [2:0] $end
+$var reg 2 -" rd_ptr [1:0] $end
+$var reg 2 ." wr_ptr [1:0] $end
+$var integer 32 /" i [31:0] $end
+$upscope $end
+$scope module inst_fifo_local $end
+$var wire 1 0 clk $end
+$var wire 32 0" din [31:0] $end
+$var wire 32 1" dout [31:0] $end
+$var wire 1 2" rd_en $end
+$var wire 1 @ rst_n $end
+$var wire 1 3" wr_en $end
+$var wire 1 4" full $end
+$var wire 1 5" empty $end
+$var parameter 32 6" ADDR_WIDTH $end
+$var parameter 32 7" DATA_WIDTH $end
+$var parameter 32 8" DEPTH $end
+$var reg 3 9" count [2:0] $end
+$var reg 2 :" rd_ptr [1:0] $end
+$var reg 2 ;" wr_ptr [1:0] $end
+$var integer 32 <" i [31:0] $end
+$upscope $end
+$scope module inst_fifo_north $end
+$var wire 1 0 clk $end
+$var wire 32 =" din [31:0] $end
+$var wire 32 >" dout [31:0] $end
+$var wire 1 ?" rd_en $end
+$var wire 1 @ rst_n $end
+$var wire 1 @" wr_en $end
+$var wire 1 A" full $end
+$var wire 1 B" empty $end
+$var parameter 32 C" ADDR_WIDTH $end
+$var parameter 32 D" DATA_WIDTH $end
+$var parameter 32 E" DEPTH $end
+$var reg 3 F" count [2:0] $end
+$var reg 2 G" rd_ptr [1:0] $end
+$var reg 2 H" wr_ptr [1:0] $end
+$var integer 32 I" i [31:0] $end
+$upscope $end
+$scope module inst_fifo_south $end
+$var wire 1 0 clk $end
+$var wire 32 J" din [31:0] $end
+$var wire 32 K" dout [31:0] $end
+$var wire 1 L" rd_en $end
+$var wire 1 @ rst_n $end
+$var wire 1 M" wr_en $end
+$var wire 1 N" full $end
+$var wire 1 O" empty $end
+$var parameter 32 P" ADDR_WIDTH $end
+$var parameter 32 Q" DATA_WIDTH $end
+$var parameter 32 R" DEPTH $end
+$var reg 3 S" count [2:0] $end
+$var reg 2 T" rd_ptr [1:0] $end
+$var reg 2 U" wr_ptr [1:0] $end
+$var integer 32 V" i [31:0] $end
+$upscope $end
+$scope module inst_fifo_west $end
+$var wire 1 0 clk $end
+$var wire 32 W" din [31:0] $end
+$var wire 32 X" dout [31:0] $end
+$var wire 1 Y" rd_en $end
+$var wire 1 @ rst_n $end
+$var wire 1 Z" wr_en $end
+$var wire 1 [" full $end
+$var wire 1 \" empty $end
+$var parameter 32 ]" ADDR_WIDTH $end
+$var parameter 32 ^" DATA_WIDTH $end
+$var parameter 32 _" DEPTH $end
+$var reg 3 `" count [2:0] $end
+$var reg 2 a" rd_ptr [1:0] $end
+$var reg 2 b" wr_ptr [1:0] $end
+$var integer 32 c" i [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100 _"
+b100000 ^"
+b10 ]"
+b100 R"
+b100000 Q"
+b10 P"
+b100 E"
+b100000 D"
+b10 C"
+b100 8"
+b100000 7"
+b10 6"
+b100 +"
+b100000 *"
+b10 )"
+b100 b
+b11 a
+b1 `
+b0 _
+b10 ^
+b10 ]
+b10 \
+$end
+#0
+$dumpvars
+b100 c"
+b0 b"
+b0 a"
+b0 `"
+1\"
+0["
+0Z"
+0Y"
+b0 X"
+b0 W"
+b100 V"
+b0 U"
+b0 T"
+b0 S"
+1O"
+0N"
+0M"
+0L"
+b0 K"
+b0 J"
+b100 I"
+b0 H"
+b0 G"
+b0 F"
+1B"
+0A"
+0@"
+0?"
+b0 >"
+b0 ="
+b100 <"
+b0 ;"
+b0 :"
+b0 9"
+15"
+04"
+03"
+02"
+b0 1"
+b0 0"
+b100 /"
+b0 ."
+b0 -"
+b0 ,"
+1("
+0'"
+0&"
+0%"
+b0 $"
+b0 #"
+b0 ""
+b0 !"
+0~
+b0 }
+b0 |
+b0 {
+0z
+b0 y
+b0 x
+b0 w
+0v
+b0 u
+b0 t
+b0 s
+0r
+b0 q
+b0 p
+b0 o
+0n
+b0 m
+b0 l
+b0 k
+b0 j
+b0 i
+b0 h
+b0 g
+b0 f
+b0 e
+b0 d
+b0 c
+b0 [
+b0 Z
+b0 Y
+b0 X
+b0 W
+b0 V
+b0 U
+b0 T
+b0 S
+b0 R
+b0 Q
+b0 P
+b0 O
+b0 N
+b0 M
+b0 L
+b0 K
+b0 J
+b0 I
+b0 H
+b0 G
+b0 F
+b0 E
+b0 D
+b0 C
+b0 B
+b0 A
+0@
+0?
+0>
+0=
+0<
+0;
+0:
+09
+08
+07
+06
+b0 5
+b0 4
+b0 3
+b0 2
+b0 1
+00
+1/
+1.
+1-
+1,
+1+
+b0 *
+b0 )
+b0 (
+b0 '
+b0 &
+0%
+0$
+0#
+0"
+0!
+$end
+#5000
+b100 c"
+b100 V"
+b100 /"
+b100 I"
+b100 <"
+10
+#10000
+00
+#15000
+b100 <"
+b100 I"
+b100 /"
+b100 V"
+b100 c"
+10
+#20000
+00
+1@
+#25000
+10
+#30000
+13"
+1@"
+b11 P
+17
+b10110100100100101011001010110010 2
+b10110100100100101011001010110010 B
+b10110100100100101011001010110010 0"
+18
+b10110100100110011010000110100001 3
+b10110100100110011010000110100001 C
+b10110100100110011010000110100001 ="
+00
+#35000
+b10110100100100101011001010110010 *
+b10110100100100101011001010110010 c
+1%
+b1 O
+b1 o
+b0 &
+b0 g
+b11 J
+b11 m
+0!
+b0 K
+b0 !"
+b0 F
+b0 }
+b10 U
+b11 Z
+b10 T
+b11 Y
+b100 i
+b100 j
+05"
+b1 9"
+b1 ;"
+b10110100100100101011001010110010 1"
+0B"
+b1 F"
+b1 H"
+b10110100100110011010000110100001 >"
+10
+#40000
+03"
+0@"
+b0 P
+b0 2
+b0 B
+b0 0"
+b0 3
+b0 C
+b0 ="
+07
+08
+00
+#45000
+10
+#50000
+00
+#55000
+10
+#60000
+00
+#65000
+10
+#70000
+12"
+b1 Q
+1n
+1;
+00
+#75000
+1?"
+02"
+b10 Q
+b10 J
+b10 m
+b0 U
+b0 Z
+b0 i
+b100 j
+b10110100100110011010000110100001 *
+b10110100100110011010000110100001 c
+1%
+b10 O
+b10 o
+15"
+b0 9"
+b0 1"
+b1 :"
+b1 p
+10
+#80000
+00
+#85000
+0?"
+b0 Q
+0n
+b0 J
+b0 m
+0%
+b0 O
+b0 o
+b0 T
+b0 Y
+b0 j
+b0 *
+b0 c
+b10 p
+1B"
+b0 F"
+b0 >"
+b1 G"
+10
+#90000
+00
+#95000
+10
+#100000
+13"
+b1 P
+17
+b10100110100100111100001111000011 2
+b10100110100100111100001111000011 B
+b10100110100100111100001111000011 0"
+00
+1?
+1>
+1=
+1<
+1;
+#105000
+12"
+b1 Q
+1v
+b10100110100100111100001111000011 (
+b10100110100100111100001111000011 e
+1#
+b1 M
+b1 w
+0~
+b0 &
+b0 g
+b1 H
+b1 u
+0!
+b0 K
+b0 !"
+b0 F
+b0 }
+b11 U
+b10 Z
+b10 i
+05"
+b1 9"
+b10 ;"
+b10100110100100111100001111000011 1"
+10
+#110000
+03"
+b0 P
+b0 2
+b0 B
+b0 0"
+07
+00
+#115000
+02"
+b0 Q
+0v
+b0 H
+b0 u
+b0 U
+b0 Z
+b0 i
+b0 (
+b0 e
+0#
+b0 M
+b0 w
+15"
+b0 9"
+b0 1"
+b10 :"
+b1 x
+10
+#120000
+00
+#125000
+10
+#130000
+1&"
+b100 P
+16
+b10100100110101001101010011010100 1
+b10100100110101001101010011010100 A
+b10100100110101001101010011010100 #"
+00
+#135000
+1%"
+b100 Q
+1r
+b10100100110101001101010011010100 )
+b10100100110101001101010011010100 d
+1$
+b100 N
+b100 s
+0~
+b0 &
+b0 g
+b100 I
+b100 q
+0!
+b0 K
+b0 !"
+b0 F
+b0 }
+b10 V
+b10 [
+b1 h
+0("
+b1 ,"
+b1 ."
+b10100100110101001101010011010100 $"
+10
+#140000
+0&"
+b0 P
+b0 1
+b0 A
+b0 #"
+06
+00
+#145000
+0%"
+b0 Q
+0r
+b0 I
+b0 q
+0$
+b0 N
+b0 s
+b0 V
+b0 [
+b0 h
+b0 )
+b0 d
+b11 t
+1("
+b0 ,"
+b0 $"
+b1 -"
+10
+#150000
+00
+#155000
+10
+#160000
+13"
+b1 P
+17
+b10010100100101011110010111100101 2
+b10010100100101011110010111100101 B
+b10010100100101011110010111100101 0"
+00
+#165000
+12"
+b1 Q
+1~
+b10010100100101011110010111100101 &
+b10010100100101011110010111100101 g
+1!
+b1 K
+b1 !"
+b1 F
+b1 }
+b10 U
+b1 Z
+b10000 i
+05"
+b1 9"
+b11 ;"
+b10010100100101011110010111100101 1"
+10
+#170000
+03"
+b0 P
+b0 2
+b0 B
+b0 0"
+07
+00
+#175000
+02"
+b0 Q
+0~
+b0 F
+b0 }
+b0 U
+b0 Z
+b0 i
+b0 &
+b0 g
+0!
+b0 K
+b0 !"
+15"
+b0 9"
+b0 1"
+b11 :"
+b1 ""
+10
+#180000
+00
+#185000
+10
+#190000
+13"
+b1 P
+17
+b10100010100101101111011011110110 2
+b10100010100101101111011011110110 B
+b10100010100101101111011011110110 0"
+00
+#195000
+12"
+b1 Q
+1z
+b10100010100101101111011011110110 '
+b10100010100101101111011011110110 f
+1"
+b1 L
+b1 {
+0~
+b0 &
+b0 g
+b1 G
+b1 y
+0!
+b0 K
+b0 !"
+b0 F
+b0 }
+b1 U
+b10 Z
+b1000 i
+05"
+b1 9"
+b0 ;"
+b10100010100101101111011011110110 1"
+10
+#200000
+03"
+b0 P
+b0 2
+b0 B
+b0 0"
+07
+00
+#205000
+02"
+b0 Q
+0z
+b0 G
+b0 y
+0"
+b0 L
+b0 {
+b10 U
+b11 Z
+b0 i
+b0 '
+b0 f
+b1 |
+15"
+b0 9"
+b10110100100100101011001010110010 1"
+b0 :"
+10
+#210000
+00
+#215000
+10
+#220000
+00
+#225000
+10
+#230000
+00
+#235000
+10
+#240000
+00
